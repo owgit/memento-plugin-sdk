@@ -1,0 +1,13 @@
+{
+  "kind": "workflow",
+  "version": 2,
+  "name": "GitHub Focus",
+  "when": "site",
+  "domain": "github.com",
+  "message": "Review tests and outstanding comments before merging.",
+  "permissions": [
+    "site.match",
+    "island.card",
+    "time.track"
+  ]
+}

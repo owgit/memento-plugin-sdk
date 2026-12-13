@@ -1,0 +1,11 @@
+{
+  "kind": "workflow",
+  "version": 2,
+  "name": "Morning launch",
+  "when": "daily",
+  "minute": 540,
+  "permissions": [
+    "clock.daily",
+    "app.launch"
+  ]
+}

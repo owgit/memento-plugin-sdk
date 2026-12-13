@@ -1,0 +1,11 @@
+{
+  "kind": "workflow",
+  "version": 2,
+  "name": "Räknepaus",
+  "when": "manual",
+  "permissions": [
+    "island.card",
+    "app.launch"
+  ],
+  "message": "Dags för en snabb räknepaus. Testa i Kalkylatorn: 12 × 15 + 36 ÷ 4. Rätt svar är 189 (180 + 9). Får du 54 räknade appen från vänster till höger utan att ta multiplikation och division först."
+}
